@@ -22,7 +22,7 @@ def mostrar_productos():
 
     return productos
 
-def añadir_producto(nombre=None, precio=None, clase=None, cantidad=None):
+def añadir_producto(nombre=None, precio=None, clase=None, cantidad=None, descripcion=None):
 
     if nombre is None:
         nombre = input("Nombre del producto: ")
@@ -36,14 +36,17 @@ def añadir_producto(nombre=None, precio=None, clase=None, cantidad=None):
     if cantidad is None:
         cantidad = int(input("Cantidad disponible: "))
 
+    if descripcion is None:
+        descripcion = input("Descripcion del producto")
+
     cursor = conexion.cursor()
 
     consulta = """
-    INSERT INTO productos (nombre, precio, clase, cantidad)
-    VALUES (%s, %s, %s, %s)
+    INSERT INTO productos (nombre, precio, clase, cantidad, descripcion)
+    VALUES (%s, %s, %s, %s, %s)
     """
 
-    valores = (nombre, precio, clase, cantidad)
+    valores = (nombre, precio, clase, cantidad, descripcion)
 
     cursor.execute(consulta, valores)
     conexion.commit()

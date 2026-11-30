@@ -1,6 +1,6 @@
 <h1 align="center"> PROYECTO CONTROL DE STOCK </h1>
 
-proyecto personal para empezar a profundizar en sql y python
+<h1 align="center">proyecto personal para empezar a profundizar en sql y python</h1>
 
 <h4 align="center">
 :construction: Proyecto en construcción :construction:
